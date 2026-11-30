@@ -1,0 +1,94 @@
+{
+    "skincare": [
+        {
+            "id": 1,
+            "categoria": "skincare",
+            "marca": "Anua",
+            "tipo": "Limpiador Purificante",
+            "precio": 14.5,
+            "tamaño": 473,
+            "img": "skincare1.avif"
+        },
+        {
+            "id": 2,
+            "categoria": "skincare",
+            "marca": "Anua",
+            "tipo": "Tónico Iluminador",
+            "precio": 17.8,
+            "tamaño": 30,
+            "img": "skincare2.avif"
+        },
+        {
+            "id": 3,
+            "categoria": "skincare",
+            "marca": "CAUDALIE",
+            "tipo": "Set Serum & Gelatina",
+            "precio": 29.5,
+            "tamaño": 50,
+            "img": "skincare3.avif"
+        },
+        {
+            "id": 4,
+            "categoria": "skincare",
+            "marca": "AESTURA",
+            "tipo": "Limpiador en espuma",
+            "precio": 16.0,
+            "tamaño": 50,
+            "img": "skincare4.avif"
+        },
+        {
+            "id": 5,
+            "categoria": "skincare",
+            "marca": "BYOMA",
+            "tipo": "Gel limpiador",
+            "precio": 12.0,
+            "tamaño": 14,
+            "img": "skincare5.avif"
+        },
+        {
+            "id": 6,
+            "categoria": "skincare",
+            "marca": "Biodance",
+            "tipo": "Mascarilla iluminadora",
+            "precio": 25.5,
+            "tamaño": 500,
+            "img": "skincare6.avif"
+        },
+        {
+            "id": 7,
+            "categoria": "skincare",
+            "marca": "Biodance",
+            "tipo": "Mascarilla calmante",
+            "precio": 24.0,
+            "tamaño": 50,
+            "img": "skincare7.avif"
+        },
+        {
+            "id": 8,
+            "categoria": "skincare",
+            "marca": "NUXE",
+            "tipo": "Desmaquillante ojos y labios",
+            "precio": 28.5,
+            "tamaño": 50,
+            "img": "skincare8.avif"
+        },
+        {
+            "id": 9,
+            "categoria": "skincare",
+            "marca": "DIOR",
+            "tipo": "Loción de rostro",
+            "precio": 42.0,
+            "tamaño": 15,
+            "img": "skincare9.avif"
+        },
+        {
+            "id": 10,
+            "categoria": "skincare",
+            "marca": "SISLEY",
+            "tipo": "Limpiador facial",
+            "precio": 94.0,
+            "tamaño": 118,
+            "img": "skincare10.avif"
+        }
+    ]
+}
