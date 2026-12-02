@@ -12,7 +12,7 @@ function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/categoria/:slug" element={<Category />} />
-      <Route path="/producto/:id" element={<Product />} />
+      <Route path="/producto/:categoria/:id" element={<Product />} />
       <Route path="/carrito" element={<Cart />} />
     </Routes>
   )
