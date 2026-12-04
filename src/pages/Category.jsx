@@ -8,15 +8,20 @@ import cepillos from '../data/cepillos.json'
 
 const DATA = { makeup, skincare, perfume, champus, cepillos }
 
-export default function Category() {
+export default function Category({ query }) {
   const { slug } = useParams()
   const lista = DATA[slug]?.[slug] ?? []
+
+  const filtrada = lista.filter((p) =>
+    `${p.marca} ${p.tipo}`.toLowerCase().includes(query.toLowerCase())
+  )
+
 
   return (
     <section>
       <h1>{slug}</h1>
-      <div className="grid">
-        {lista.map((producto) => (
+      <div className="product-grid">
+        {filtrada.map((producto) => (
           <ProductCard key={producto.id} producto={producto} />
         ))}
       </div>

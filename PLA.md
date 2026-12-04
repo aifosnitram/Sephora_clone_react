@@ -8,8 +8,11 @@ Due **14 December 2026**. Source of truth for what to port: `~/projects/Web_proj
 - React 19.3 + Vite 8.3, `main.jsx` correct, `index.html` bare with `<div id="root">`.
 - `src/data/` has all five JSON files (`makeup`, `skincare`, `perfume`, `champus`, `cepillos`); each is
   `{ "<category>": [ { id, categoria, marca, tipo, precio, tamaño, img } ] }`.
-- `src/css/style.css` (664 lines) and `src/css/sephora-style.css` (280) came across; `src/index.css` is
-  empty and `src/App.css` is still Vite's default.
+- `src/css/style.css` (664 lines) and `src/css/sephora-style.css` (280) came across. **Checked 4 December
+  2026:** `src/index.css` is already style.css and `src/App.css` is already sephora-style.css, byte for
+  byte apart from line endings, and `main.jsx` imports index.css while `App.jsx` imports App.css. So the
+  stylesheets are loaded once each already, and there is nothing to import; what is left is that the
+  components use `grid` and `card` while the CSS styles `.product-grid` and `.products`.
 - `App.jsx` had an empty component body and imported `../data/makeup.json` (should be `./data/...`).
 - `ProductCard.jsx`, `Header.jsx`, `Footer.jsx` are empty files.
 
