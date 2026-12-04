@@ -5,6 +5,7 @@
             "categoria": "skincare",
             "marca": "Anua",
             "tipo": "Limpiador Purificante",
+            "descripcion": "Limpiador facial de textura suave que elimina impurezas y exceso de grasa sin resecar.",
             "precio": 14.5,
             "tamaño": 473,
             "img": "skincare1.avif"
@@ -14,6 +15,7 @@
             "categoria": "skincare",
             "marca": "Anua",
             "tipo": "Tónico Iluminador",
+            "descripcion": "Tónico facial que refresca y prepara la piel, dejando un acabado luminoso.",
             "precio": 17.8,
             "tamaño": 30,
             "img": "skincare2.avif"
@@ -23,6 +25,7 @@
             "categoria": "skincare",
             "marca": "CAUDALIE",
             "tipo": "Set Serum & Gelatina",
+            "descripcion": "Set con sérum y gelatina hidratante para completar la rutina facial.",
             "precio": 29.5,
             "tamaño": 50,
             "img": "skincare3.avif"
@@ -32,6 +35,7 @@
             "categoria": "skincare",
             "marca": "AESTURA",
             "tipo": "Limpiador en espuma",
+            "descripcion": "Limpiador en espuma que arrastra impurezas y respeta la barrera de la piel.",
             "precio": 16.0,
             "tamaño": 50,
             "img": "skincare4.avif"
@@ -41,6 +45,7 @@
             "categoria": "skincare",
             "marca": "BYOMA",
             "tipo": "Gel limpiador",
+            "descripcion": "Gel limpiador ligero para uso diario que deja la piel limpia y cómoda.",
             "precio": 12.0,
             "tamaño": 14,
             "img": "skincare5.avif"
@@ -50,6 +55,7 @@
             "categoria": "skincare",
             "marca": "Biodance",
             "tipo": "Mascarilla iluminadora",
+            "descripcion": "Mascarilla facial iluminadora para devolver luminosidad a la piel apagada.",
             "precio": 25.5,
             "tamaño": 500,
             "img": "skincare6.avif"
@@ -59,6 +65,7 @@
             "categoria": "skincare",
             "marca": "Biodance",
             "tipo": "Mascarilla calmante",
+            "descripcion": "Mascarilla calmante para pieles sensibles o reactivas.",
             "precio": 24.0,
             "tamaño": 50,
             "img": "skincare7.avif"
@@ -68,6 +75,7 @@
             "categoria": "skincare",
             "marca": "NUXE",
             "tipo": "Desmaquillante ojos y labios",
+            "descripcion": "Desmaquillante bifásico para ojos y labios, retira el maquillaje sin frotar.",
             "precio": 28.5,
             "tamaño": 50,
             "img": "skincare8.avif"
@@ -77,6 +85,7 @@
             "categoria": "skincare",
             "marca": "DIOR",
             "tipo": "Loción de rostro",
+            "descripcion": "Loción facial que completa la limpieza y prepara la piel para el tratamiento.",
             "precio": 42.0,
             "tamaño": 15,
             "img": "skincare9.avif"
@@ -86,6 +95,7 @@
             "categoria": "skincare",
             "marca": "SISLEY",
             "tipo": "Limpiador facial",
+            "descripcion": "Limpiador facial de textura cremosa que limpia en profundidad con suavidad.",
             "precio": 94.0,
             "tamaño": 118,
             "img": "skincare10.avif"

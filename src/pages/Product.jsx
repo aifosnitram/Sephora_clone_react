@@ -16,7 +16,7 @@ export default function Product() {
 
   const { marca, tipo, precio, tamaño, img } = producto
   return (
-    <article className='product'>
+    <article className='productnp'>
       <img src={`/img/${categoria}/${img}`} alt={tipo} />
       <h1>{marca}</h1>
       <p>{tipo}</p>

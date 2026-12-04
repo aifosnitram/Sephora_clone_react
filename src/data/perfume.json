@@ -5,6 +5,7 @@
             "categoria": "perfume",
             "marca": "Chanel",
             "tipo": "N5 (Mujer)",
+            "descripcion": "Fragancia femenina floral aldehídica, uno de los clásicos de la casa.",
             "precio": 150.0,
             "tamaño": 100,
             "img": "perfume1.avif"
@@ -14,6 +15,7 @@
             "categoria": "perfume",
             "marca": "Chanel",
             "tipo": "Splendide",
+            "descripcion": "Fragancia femenina de Chanel de carácter elegante.",
             "precio": 80.0,
             "tamaño": 50,
             "img": "perfume2.avif"
@@ -23,6 +25,7 @@
             "categoria": "perfume",
             "marca": "Giorgio Armani",
             "tipo": "Acqua di Gio (Hombre)",
+            "descripcion": "Fragancia masculina fresca y acuática, de las más reconocidas de Armani.",
             "precio": 85.5,
             "tamaño": 75,
             "img": "perfume3.webp"
@@ -32,6 +35,7 @@
             "categoria": "perfume",
             "marca": "Carolina Herrera",
             "tipo": "Good Girl (Mujer)",
+            "descripcion": "Fragancia femenina oriental floral, reconocible por su frasco en forma de zapato.",
             "precio": 110.0,
             "tamaño": 80,
             "img": "perfume4.avif"
@@ -41,6 +45,7 @@
             "categoria": "perfume",
             "marca": "Paco Rabanne",
             "tipo": "1 Million (Hombre)",
+            "descripcion": "Fragancia masculina especiada y cálida de Paco Rabanne.",
             "precio": 78.0,
             "tamaño": 100,
             "img": "perfume5.avif"
@@ -50,6 +55,7 @@
             "categoria": "perfume",
             "marca": "Yves Saint Laurent",
             "tipo": "Libre (Mujer)",
+            "descripcion": "Fragancia femenina floral con contraste de lavanda y azahar.",
             "precio": 105.0,
             "tamaño": 90,
             "img": "perfume6.avif"
@@ -59,6 +65,7 @@
             "categoria": "perfume",
             "marca": "Hugo Boss",
             "tipo": "Boss Bottled (Hombre)",
+            "descripcion": "Fragancia masculina amaderada y especiada de Hugo Boss.",
             "precio": 72.0,
             "tamaño": 100,
             "img": "perfume7.webp"
@@ -68,6 +75,7 @@
             "categoria": "perfume",
             "marca": "Lancôme",
             "tipo": "La Vie Est Belle (Mujer)",
+            "descripcion": "Fragancia femenina gourmand floral, dulce y muy reconocible.",
             "precio": 98.0,
             "tamaño": 75,
             "img": "perfume8.avif"
@@ -77,6 +85,7 @@
             "categoria": "perfume",
             "marca": "Versace",
             "tipo": "Eros (Hombre)",
+            "descripcion": "Fragancia masculina intensa y aromática de Versace.",
             "precio": 82.0,
             "tamaño": 100,
             "img": "perfume9.avif"
@@ -86,6 +95,7 @@
             "categoria": "perfume",
             "marca": "Marc Jacobs",
             "tipo": "Perfect",
+            "descripcion": "Fragancia femenina floral de Marc Jacobs, en un frasco inspirado en un lazo.",
             "precio": 88.0,
             "tamaño": 50,
             "img": "perfume10.webp"

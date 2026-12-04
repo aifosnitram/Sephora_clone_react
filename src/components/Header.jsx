@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-function Header({ query, onQueryChange }) {
+function Header({ query, onQueryChange, unidades, numFavoritos }) {
   return (
     <header className="header">
       <div className="header-top">
@@ -27,9 +27,13 @@ function Header({ query, onQueryChange }) {
           </div>
           <div className="icon">
             <i className="fa fa-heart"></i>
+            {numFavoritos > 0 && (
+              <span className="cart-count">{numFavoritos}</span>
+            )}
           </div>
-          <Link to="/cesta" className="icon">
+          <Link to="/carrito" className="icon">
             <i className="fa fa-bag-shopping"></i>
+            {unidades > 0 && <span className="cart-count">{unidades}</span>}
           </Link>
         </div>
       </div>

@@ -5,90 +5,100 @@
             "categoria": "cepillos",
             "marca": "FENTY BEAUTY",
             "tipo": "Fine Linez",
+            "descripcion": "Herramienta de precisión de Fenty Beauty para aplicar producto en zonas pequeñas.",
             "precio": 25,
             "tamaño": 25,
-            "img":"cepillo1.webp"
+            "img": "cepillo1.webp"
         },
         {
             "id": 2,
             "categoria": "cepillos",
             "marca": "Tangle Teezer",
             "tipo": "Desenredante",
+            "descripcion": "Cepillo desenredante que separa los nudos sin tirar del cabello.",
             "precio": 20,
             "tamaño": 10,
-            "img":"cepillo2.avif"
+            "img": "cepillo2.avif"
         },
         {
             "id": 3,
             "categoria": "cepillos",
             "marca": "Denman",
             "tipo": "Definidor de Rizos",
+            "descripcion": "Cepillo definidor de rizos, ayuda a marcar la forma de las ondas y los rizos.",
             "precio": 18.0,
             "tamaño": 22,
-            "img":"cepillo3.jpg"
+            "img": "cepillo3.jpg"
         },
         {
             "id": 4,
             "categoria": "cepillos",
             "marca": "GHD",
             "tipo": "Cepillo volumen",
+            "descripcion": "Cepillo de cerdas que aporta volumen al peinar.",
             "precio": 25.5,
             "tamaño": 45,
-            "img":"cepillo4.avif"
+            "img": "cepillo4.avif"
         },
         {
             "id": 5,
             "categoria": "cepillos",
             "marca": "AVEDA",
             "tipo": "Cepillo de madera",
+            "descripcion": "Cepillo de madera con cerdas naturales para desenredar y alisar.",
             "precio": 35.0,
             "tamaño": 26,
-            "img":"cepillo5.avif"
+            "img": "cepillo5.avif"
         },
         {
             "id": 6,
             "categoria": "cepillos",
             "marca": "GHD",
             "tipo": "Cepillo secador",
+            "descripcion": "Cepillo secador eléctrico que seca y peina en un solo paso.",
             "precio": 419.0,
             "tamaño": 23,
-            "img":"cepillo6.avif"
+            "img": "cepillo6.avif"
         },
         {
             "id": 7,
             "categoria": "cepillos",
             "marca": "FENTY HAIR",
             "tipo": "3 en 1",
+            "descripcion": "Cepillo 3 en 1 para peinar, definir y dar forma.",
             "precio": 16.5,
             "tamaño": 21,
-            "img":"cepillo7.avif"
+            "img": "cepillo7.avif"
         },
         {
             "id": 8,
             "categoria": "cepillos",
             "marca": "HAIR RITUEL BY SISLEY",
             "tipo": "Redondo",
+            "descripcion": "Cepillo redondo para dar forma y volumen con el secador.",
             "precio": 80.0,
             "tamaño": 35,
-            "img":"cepillo8.webp"
+            "img": "cepillo8.webp"
         },
         {
             "id": 9,
             "categoria": "cepillos",
             "marca": "SEPHORA COLLECTION",
             "tipo": "Cepillo de aire",
+            "descripcion": "Cepillo de aire para secar y dar forma con aire caliente.",
             "precio": 69.0,
             "tamaño": 24,
-            "img":"cepillo9.avif"
+            "img": "cepillo9.avif"
         },
         {
             "id": 10,
             "categoria": "cepillos",
             "marca": "TANGLE TEEZER",
             "tipo": "Compacto",
+            "descripcion": "Versión compacta del desenredante, para llevar en el bolso.",
             "precio": 16.5,
             "tamaño": 8,
-            "img":"cepillo10.avif"
+            "img": "cepillo10.avif"
         }
     ]
 }

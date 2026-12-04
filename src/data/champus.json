@@ -5,90 +5,100 @@
             "categoria": "champus",
             "marca": "FENTY HAIR",
             "tipo": "Estuche",
+            "descripcion": "Estuche de productos capilares de Fenty Hair para completar la rutina.",
             "precio": 55.0,
             "tamaño": 400,
-            "img":"champu1.avif"
+            "img": "champu1.avif"
         },
         {
             "id": 2,
             "categoria": "champus",
             "marca": "OUAI",
             "tipo": "Detox",
+            "descripcion": "Champú detox con vinagre de manzana que limpia en profundidad y aporta brillo.",
             "precio": 14.8,
             "tamaño": 350,
-            "img":"champu2.avif"
+            "img": "champu2.avif"
         },
         {
             "id": 3,
             "categoria": "champus",
             "marca": "KÉRASTASE",
             "tipo": "Bain Nutri",
+            "descripcion": "Champú nutritivo para cabello seco, suaviza y facilita el peinado.",
             "precio": 34.2,
             "tamaño": 300,
-            "img":"champu3.avif"
+            "img": "champu3.avif"
         },
         {
             "id": 4,
             "categoria": "champus",
             "marca": "GOA ORGANICS",
             "tipo": "Graso",
+            "descripcion": "Champú para cabello graso que equilibra y controla el exceso de sebo.",
             "precio": 25.0,
             "tamaño": 400,
-            "img":"champu4.avif"
+            "img": "champu4.avif"
         },
         {
             "id": 5,
             "categoria": "champus",
             "marca": "GOA ORGANICS",
             "tipo": "grueso",
+            "descripcion": "Champú para cabello grueso, limpia y aporta cuerpo sin apelmazar.",
             "precio": 34.7,
             "tamaño": 350,
-            "img":"champu4.webp"
+            "img": "champu4.webp"
         },
         {
             "id": 6,
             "categoria": "champus",
             "marca": "SOL DE JANEIRO",
             "tipo": "reparador + fortalecedor",
+            "descripcion": "Champú reparador y fortalecedor para cabello dañado.",
             "precio": 14.5,
             "tamaño": 400,
-            "img":"champu6.avif"
+            "img": "champu6.avif"
         },
         {
             "id": 7,
             "categoria": "champus",
             "marca": "FENTY HAIR",
             "tipo": "Reparador hidratante",
+            "descripcion": "Champú reparador hidratante para cabello seco o procesado.",
             "precio": 16.0,
             "tamaño": 500,
-            "img":"champu7.avif"
+            "img": "champu7.avif"
         },
         {
             "id": 8,
             "categoria": "champus",
             "marca": "OUAI",
             "tipo": "Cabello y cuerpo",
+            "descripcion": "Fórmula para cabello y cuerpo, limpia ambos en un solo paso.",
             "precio": 43.9,
             "tamaño": 350,
-            "img":"champu8.avif"
+            "img": "champu8.avif"
         },
         {
             "id": 9,
             "categoria": "champus",
             "marca": "OUAI",
             "tipo": "Cabello fino",
+            "descripcion": "Champú para cabello fino, aporta ligereza y volumen.",
             "precio": 35.2,
             "tamaño": 400,
-            "img":"champu9.avif"
+            "img": "champu9.avif"
         },
         {
             "id": 10,
             "categoria": "champus",
             "marca": "CHAMPO",
             "tipo": "voluminizante",
+            "descripcion": "Champú voluminizante que aporta cuerpo al cabello sin dejarlo pesado.",
             "precio": 12.0,
             "tamaño": 300,
-            "img":"champu10.webp"
+            "img": "champu10.webp"
         }
     ]
 }
