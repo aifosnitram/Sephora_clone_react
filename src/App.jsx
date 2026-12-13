@@ -11,13 +11,14 @@ import Modal from "./components/Modal.jsx";
 // App only decides which page answers which URL; each page does the work.
 function App() {
   const [query, setQuery] = useState("");
-  const [seleccionado, setSeleccionado] = useState(null);
+  const [detalle, setDetalle] = useState(null);
   const [carrito, setCarrito] = useState(() =>
     JSON.parse(localStorage.getItem("carrito") ?? "[]"),
   );
   const [favoritos, setFavoritos] = useState(() =>
     JSON.parse(localStorage.getItem("favoritos") ?? "[]"),
   );
+  const cerrarDetalle = () => setDetalle(null);
 
   useEffect(() => {
     localStorage.setItem("carrito", JSON.stringify(carrito));
@@ -72,9 +73,10 @@ function App() {
             <Home
               query={query}
               onAdd={anadirAlCarrito}
-              onVer={setSeleccionado}
+              onVer={setDetalle}
               favoritos={favoritos}
               onFav={alternarFavorito}
+              onClose={cerrarDetalle}
             />
           }
         />
@@ -84,19 +86,20 @@ function App() {
             <Category
               query={query}
               onAdd={anadirAlCarrito}
-              onVer={setSeleccionado}
+              onVer={setDetalle}
               favoritos={favoritos}
               onFav={alternarFavorito}
+              onClose={cerrarDetalle}
             />
           }
         />
-        <Route path="/producto/:categoria/:id" element={<Product />} />
+        <Route path="/producto/:categoria/:id" element={<Product onAdd={anadirAlCarrito} onFav={alternarFavorito} favoritos={favoritos} />} />
         <Route
           path="/carrito"
           element={<Cart carrito={carrito} setCarrito={setCarrito} />}
         />
       </Routes>
-      <Modal producto={seleccionado} onClose={() => setSeleccionado(null)} />
+      <Modal producto={detalle} onClose={cerrarDetalle} />
     </>
   );
 }

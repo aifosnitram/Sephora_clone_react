@@ -2,7 +2,7 @@
 import { Link } from "react-router-dom";
 
 // One card. It receives a single product object (prop `producto`) and draws it.
-function ProductCard({ producto, onAdd, onVer, onFav, favoritos = [] }) {
+function ProductCard({ producto, onAdd, onVer, onFav, favoritos = [], onClose }) {
   const esFavorito = favoritos.some(
     (f) => f.categoria === producto.categoria && f.id === producto.id,
   );
@@ -16,10 +16,11 @@ function ProductCard({ producto, onAdd, onVer, onFav, favoritos = [] }) {
         onClick={() => onFav(producto)}
       ></i>
 
-      <Link to={`/producto/${producto.categoria}/${producto.id}`}>
+      <Link to={`/producto/${producto.categoria}/${producto.id}`} onClick={onClose}>
         <img
           src={`/img/${producto.categoria}/${producto.img}`}
           alt={producto.tipo}
+          
         />
         <p className="product-name">{producto.tipo}</p>
         <p>{producto.marca}</p>

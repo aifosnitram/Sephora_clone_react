@@ -8,7 +8,7 @@ import cepillos from "../data/cepillos.json";
 
 const DATA = { makeup, skincare, perfume, champus, cepillos };
 
-export default function Category({ query, onAdd, onVer, onFav, favoritos }) {
+export default function Category({ query, onAdd, onVer, onFav, favoritos, onClose }) {
   const { slug } = useParams();
   const lista = DATA[slug]?.[slug] ?? [];
 
@@ -28,6 +28,7 @@ export default function Category({ query, onAdd, onVer, onFav, favoritos }) {
             onVer={onVer}
             onFav={onFav}
             favoritos={favoritos}
+            onClose={onClose}
           />
         ))}
       </div>
